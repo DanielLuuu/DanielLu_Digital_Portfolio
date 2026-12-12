@@ -3,27 +3,39 @@ body{
 }
 
 #Title{
-    text-align: center;
-    background-color: #1b2a41;
     color: #ccc9dc;
-    padding: 50px 0 50px 0;
-    border-radius: 0 75px 0 75px;
     font-family:'Times New Roman', Times, serif;
 }
 
-#Icon-container{
-    text-align: center;
+#greetingMessage{
+    color: #ccc9dc;
+    font-family:'Times New Roman', Times, serif;
 }
 
-#Profile-icon{
-    object-fit: cover;
-    object-position: center 3px;
+#titleContainer{
+    text-align: center;
+    background-color: #1b2a41;
+    padding: 25px 0 25px 0;
+    width: 100%;
+}
+
+#iconContainer{
+    overflow: hidden;
+    border-radius: 50%;
     height: 200px;
     width: 200px;
-    border-radius: 100px;
+    margin: 0 auto;
 }
 
-#Introduction-container{
+#profileIcon{
+    display: block;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    transform: scale(1.15);
+}
+
+#introductionContainer{
     margin-top: 20px;
     text-align: center;
     background-color: #324a5f;
@@ -49,7 +61,7 @@ body{
     background-color: #324a5f;
 }
 
-.topBar-button{
+.topBarButton{
     background-color: #324a5f;
     color:#ccc9dc;
     border: none;
