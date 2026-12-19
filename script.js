@@ -8,7 +8,7 @@ let greetingMessage = document.getElementById("greetingMessage");
 
 if (3 <= hour && hour <= 12) {
     greetingMessage.innerHTML = morningMessage;
-} else if (hour <= 18) {
+} else if (hour <= 18 && hour > 12) {
     greetingMessage.innerHTML = afternoonMessage;
 } else {
     greetingMessage.innerHTML = eveningMessage;

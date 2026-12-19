@@ -7,7 +7,7 @@
     </head>
 
     <body>
-        <div id=""topBar>
+        <div id="topBar">
             <button class="topBarButton">Home</button><button class="topBarButton">Themes</button>
         </div>
         <div id="titleContainer">
@@ -24,6 +24,38 @@
             </h2>
             <a class="link" href="https://www.linkedin.com/in/daniel-lu-191783384">LinkedIn</a>
             <a class="link" href="https://github.com/DanielLuuu">GitHub</a>
+        </div>
+        <div id="projectsSection">
+            <h1>Projects</h1>
+            <h2>These are a list of projects I have completed or currently working on</h2>
+            <div class="projectCard">
+                <h3 class="projectTitle">Confluence Page Translator</h3>
+                <ul class="projectList">
+                    <li>Student team building a Confluence Cloud app (Atlassian Forge, React, JavaScript) with Atlassian as the client, translating pages into the reader's language using an LLM; graded 87 (HD).</li>
+                    <li>Main point of contact with the Atlassian client: gathered requirements and defined the project scope and priorities.</li>
+                    <li>Implemented the auto-translate feature across the Forge backend (resolvers, translation service) and React frontend, and built the translation progress bar.</li>
+                    <li>Worked in a codebase with 263 automated tests (Vitest), GitLab CI on every merge request and automatic staging deploys.</li>
+                </ul>
+            </div>
+            <div class="projectCard">
+                <h3 class="projectTitle">RNG Navigators Website</h3>
+                <ul class="projectList">
+                    <li>Built and deployed a JavaScript/Supabase app for a Pokémon card business: a login-gated inventory editor and a public storefront with an enquiry cart.</li>
+                    <li>Secured admin access with Supabase Auth, a private admin allowlist and PostgreSQL row-level security, keeping the public catalogue read-only.</li>
+                    <li>Built a seller intake flow on a Supabase Edge Function with private photo storage, image compression, Turnstile CAPTCHA and upload quotas.</li>
+                    <li>Wrote 48 automated Node.js tests covering authentication, session isolation, storefront and intake flows; deployed on Vercel.</li>
+                </ul>
+                <a class="projectLink" href="https://rng-database.vercel.app/public.html">Link To RNG Navigators Website</a>
+            </div>
+            <div class="projectCard">
+                <h3 class="projectTitle">ONEARMY Community Platform</h3>
+                <ul class="projectList">
+                    <li>Contributed to ONEARMY’s open-source Community Platform, working within an established TypeScript/React codebase.</li>
+                    
+                <a class="projectLink" href="https://www.onearmy.earth/">Link To ONEARMY Community Platform Website</a>
+                <br>
+                <a class="projectLink" href="https://github.com/ONEARMY/community-platform">Link To ONEARMY Community Platform GitHub Repository</a>
+            </div>
         </div>
         <script src="script.js"></script>
     </body>
